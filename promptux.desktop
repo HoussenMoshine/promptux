@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Promptux
+GenericName=Teleprompter
+Comment=Promptux — téléprompteur léger piloté par la voix, bandeau au-dessus de la webcam
+Exec=promptux
+TryExec=promptux
+Icon=promptux
+Terminal=false
+Categories=Utility;
+Keywords=teleprompter;promptux;prompteur;video;

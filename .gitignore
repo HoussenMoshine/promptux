@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Outils et éditeurs
+.idea/
+.vscode/
+*.swp
+*~
+
+# Système
+.DS_Store
+
+# Fichiers locaux éventuels
+*.local

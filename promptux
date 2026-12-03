@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lanceur de Promptux. Aucun environnement virtuel, aucune installation.
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+exec python3 "$DIR/src/main.py" "$@"
